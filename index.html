@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>to gwy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+
+</head>
+<body>
+    <div class="envelope">
+        <div class="flap">
+            <video class="flap-video" autoplay loop muted playsinline>
+                <source src="myLove.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="envelope-body">
+            <div class="note-paper">
+                <h1>Will you be my valentine?</h1>
+                <div class="container">
+                    <button id="yesBtn">YES</button>
+                    <button id="noBtn">NO</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modalyes" class="modal">
+        <div class="modal-content">
+            <span class="close" id="closeyes">×</span>
+
+            <div class="main-content">
+                <h2>happy valentine's day, my baby!</h2>
+                <p>I love you, always. in all ways:)</p>
+
+                <button id="openLetterBtn" class="open-letter-btn">
+                    <span>Open</span>
+                    <span class="heart-icon">💌</span>
+                </button>
+            </div>
+
+            <div class="gallery-container">
+                <div class="gallery-item"><img src="pic1.jpg" alt="Memory 1"></div>
+                <div class="gallery-item"><img src="pic2.jpg" alt="Memory 2"></div>
+                <div class="gallery-item"><img src="pic3.jpg" alt="Memory 3"></div>
+                <div class="gallery-item"><img src="pic4.jpg" alt="Memory 4"></div>
+                <div class="gallery-item"><img src="pic5.jpg" alt="Memory 5"></div>
+                <div class="gallery-item"><img src="pic6.jpg" alt="Memory 6"></div>
+                <div class="gallery-item"><img src="pic7.jpg" alt="Memory 7"></div>
+                <div class="gallery-item"><img src="pic8.jpg" alt="Memory 8"></div>
+                <div class="gallery-item"><img src="pic9.jpg" alt="Memory 9"></div>
+            </div>
+
+            <div class="video-section">
+                <button class="show-video-btn">Click</button>
+                <video id="loveVideo" class="cute-video" controls>
+                    <source src="myLove.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+
+        <div id="letterModal" class="letter-modal">
+            <div class="letter-content">
+                <span class="letter-close">×</span>
+                <div class="letter-paper">
+                    <h2></h2>
+                    <p>Hi baby!! thank you for being there for me, for not giving up on me nd always understanding me. kahit minsan makulit ako, makakalimutin, or minsan ang kulit kulit ko na talaga. you still choose to be patient w me. hindi ka nagsawang intindihin ako. i promise I'll keep trying to be better. not just for you, but for us:)</p>
+                    <p class="signature">with all my love,<br>veron:)</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
